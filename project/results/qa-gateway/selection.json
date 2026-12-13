@@ -1,0 +1,6 @@
+{
+  "variant": "length2",
+  "long_limit": 2,
+  "filter": "All requests succeed and short TTFT p95 improves at least 25% versus FIFO",
+  "rank": "Largest total goodput, then lower long and short TTFT p95"
+}

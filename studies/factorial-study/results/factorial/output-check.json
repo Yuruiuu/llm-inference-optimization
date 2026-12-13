@@ -1,0 +1,106 @@
+{
+  "budget": {
+    "short": {
+      "pairs": 144,
+      "text_equal": 105,
+      "containment_transitions": {
+        "lost": 0,
+        "gained": 0
+      },
+      "token_f1_length": 0.20909,
+      "token_f1_variant": 0.20835,
+      "length_stops_length": 2,
+      "length_stops_variant": 2
+    },
+    "long": {
+      "pairs": 72,
+      "text_equal": 56,
+      "containment_transitions": {
+        "lost": 0,
+        "gained": 0
+      },
+      "token_f1_length": 0.35052,
+      "token_f1_variant": 0.35183,
+      "length_stops_length": 34,
+      "length_stops_variant": 34
+    }
+  },
+  "reserve": {
+    "short": {
+      "pairs": 144,
+      "text_equal": 101,
+      "containment_transitions": {
+        "lost": 0,
+        "gained": 0
+      },
+      "token_f1_length": 0.20909,
+      "token_f1_variant": 0.20726,
+      "length_stops_length": 2,
+      "length_stops_variant": 1
+    },
+    "long": {
+      "pairs": 72,
+      "text_equal": 53,
+      "containment_transitions": {
+        "lost": 0,
+        "gained": 0
+      },
+      "token_f1_length": 0.35052,
+      "token_f1_variant": 0.35207,
+      "length_stops_length": 34,
+      "length_stops_variant": 34
+    }
+  },
+  "protect": {
+    "short": {
+      "pairs": 144,
+      "text_equal": 105,
+      "containment_transitions": {
+        "lost": 0,
+        "gained": 0
+      },
+      "token_f1_length": 0.20909,
+      "token_f1_variant": 0.2079,
+      "length_stops_length": 2,
+      "length_stops_variant": 2
+    },
+    "long": {
+      "pairs": 72,
+      "text_equal": 55,
+      "containment_transitions": {
+        "lost": 0,
+        "gained": 0
+      },
+      "token_f1_length": 0.35052,
+      "token_f1_variant": 0.35002,
+      "length_stops_length": 34,
+      "length_stops_variant": 35
+    }
+  },
+  "adaptive": {
+    "short": {
+      "pairs": 144,
+      "text_equal": 103,
+      "containment_transitions": {
+        "lost": 0,
+        "gained": 0
+      },
+      "token_f1_length": 0.20909,
+      "token_f1_variant": 0.20585,
+      "length_stops_length": 2,
+      "length_stops_variant": 1
+    },
+    "long": {
+      "pairs": 72,
+      "text_equal": 53,
+      "containment_transitions": {
+        "lost": 0,
+        "gained": 0
+      },
+      "token_f1_length": 0.35052,
+      "token_f1_variant": 0.35028,
+      "length_stops_length": 34,
+      "length_stops_variant": 34
+    }
+  }
+}

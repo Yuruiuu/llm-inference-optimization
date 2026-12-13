@@ -1,0 +1,19 @@
+{
+  "default": [
+    {
+      "trace": "dell-PowerEdge-R740_1735558.1796957491465599400.pt.trace.json.gz",
+      "cuda_graph_launch_calls": 1740,
+      "direct_kernel_launch_calls": 14300,
+      "gpu_kernel_events": 31356
+    }
+  ],
+  "compact": [
+    {
+      "trace": "dell-PowerEdge-R740_1734859.1796957294706858803.pt.trace.json.gz",
+      "cuda_graph_launch_calls": 1740,
+      "direct_kernel_launch_calls": 14300,
+      "gpu_kernel_events": 31496
+    }
+  ],
+  "interpretation": "Counts refer to CUDA API calls in profiler runs. Piecewise CUDA Graph includes direct kernels within covered steps, so direct launch counts cannot measure the exact fallback step rate."
+}

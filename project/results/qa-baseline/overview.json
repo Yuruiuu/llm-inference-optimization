@@ -1,0 +1,192 @@
+{
+  "aggregation": "Median of three per-run values unless stated. Request counts are summed.",
+  "scenarios": {
+    "burst": {
+      "runs": 3,
+      "throughput_rps": 1.968,
+      "goodput_rps": 1.142,
+      "server_mean_ms": {
+        "queue": 138.46,
+        "prefill": 277.231,
+        "decode": 705.113
+      },
+      "queue_peak": 3.0,
+      "kv_peak_pct": 16.24,
+      "gpu_mean_pct": 64.84,
+      "cache_hit_pct": [
+        8.47,
+        14.2,
+        8.54
+      ],
+      "all": {
+        "n": 141,
+        "success": 141,
+        "slo_pass": 82,
+        "ttft_p95_ms": 1867.212,
+        "ttft_p95_repetitions_ms": [
+          1867.212,
+          1969.153,
+          1676.986
+        ],
+        "tpot_p95_ms": 38.856
+      },
+      "short": {
+        "n": 96,
+        "success": 96,
+        "slo_pass": 73,
+        "ttft_p95_ms": 1735.003,
+        "ttft_p95_repetitions_ms": [
+          1807.73,
+          1735.003,
+          1617.13
+        ],
+        "tpot_p95_ms": 14.163
+      },
+      "long": {
+        "n": 45,
+        "success": 45,
+        "slo_pass": 9,
+        "ttft_p95_ms": 1995.019,
+        "ttft_p95_repetitions_ms": [
+          1995.019,
+          1996.094,
+          1841.273
+        ],
+        "tpot_p95_ms": 73.241
+      }
+    },
+    "mixed": {
+      "runs": 3,
+      "throughput_rps": 1.966,
+      "goodput_rps": 1.757,
+      "server_mean_ms": {
+        "queue": 0.064,
+        "prefill": 126.665,
+        "decode": 623.435
+      },
+      "queue_peak": 0.0,
+      "kv_peak_pct": 6.77,
+      "gpu_mean_pct": 76.84,
+      "cache_hit_pct": [
+        8.46,
+        14.2,
+        8.53
+      ],
+      "all": {
+        "n": 141,
+        "success": 141,
+        "slo_pass": 118,
+        "ttft_p95_ms": 531.36,
+        "ttft_p95_repetitions_ms": [
+          507.351,
+          531.36,
+          948.812
+        ],
+        "tpot_p95_ms": 23.094
+      },
+      "short": {
+        "n": 96,
+        "success": 96,
+        "slo_pass": 74,
+        "ttft_p95_ms": 427.105,
+        "ttft_p95_repetitions_ms": [
+          427.105,
+          423.298,
+          617.58
+        ],
+        "tpot_p95_ms": 23.937
+      },
+      "long": {
+        "n": 45,
+        "success": 45,
+        "slo_pass": 44,
+        "ttft_p95_ms": 587.607,
+        "ttft_p95_repetitions_ms": [
+          522.634,
+          587.607,
+          1076.673
+        ],
+        "tpot_p95_ms": 13.104
+      }
+    },
+    "short": {
+      "runs": 3,
+      "throughput_rps": 1.34,
+      "goodput_rps": 1.34,
+      "server_mean_ms": {
+        "queue": 0.171,
+        "prefill": 22.599,
+        "decode": 467.009
+      },
+      "queue_peak": 0.0,
+      "kv_peak_pct": 0.29,
+      "gpu_mean_pct": 50.36,
+      "cache_hit_pct": [
+        19.25,
+        18.9,
+        19.96
+      ],
+      "all": {
+        "n": 96,
+        "success": 96,
+        "slo_pass": 96,
+        "ttft_p95_ms": 63.02,
+        "ttft_p95_repetitions_ms": [
+          70.337,
+          62.288,
+          63.02
+        ],
+        "tpot_p95_ms": 11.784
+      },
+      "short": {
+        "n": 96,
+        "success": 96,
+        "slo_pass": 96,
+        "ttft_p95_ms": 63.02,
+        "ttft_p95_repetitions_ms": [
+          70.337,
+          62.288,
+          63.02
+        ],
+        "tpot_p95_ms": 11.784
+      }
+    }
+  },
+  "paired_burst_effect": [
+    {
+      "rep": 1,
+      "near_n": 6,
+      "near_ttft_delta_ms": 1074.819,
+      "away_n": 26,
+      "away_ttft_delta_ms": -0.237
+    },
+    {
+      "rep": 2,
+      "near_n": 6,
+      "near_ttft_delta_ms": 1195.114,
+      "away_n": 26,
+      "away_ttft_delta_ms": 0.561
+    },
+    {
+      "rep": 3,
+      "near_n": 6,
+      "near_ttft_delta_ms": 1218.359,
+      "away_n": 26,
+      "away_ttft_delta_ms": 0.098
+    }
+  ],
+  "client_dispatch_p95_max_ms": 2.457,
+  "preemptions": {
+    "r1-burst": 0.0,
+    "r1-mixed": 0.0,
+    "r1-short": 0.0,
+    "r2-burst": 0.0,
+    "r2-mixed": 0.0,
+    "r2-short": 0.0,
+    "r3-burst": 0.0,
+    "r3-mixed": 0.0,
+    "r3-short": 0.0
+  },
+  "total_requests": 378,
+  "successful_requests": 378
+}

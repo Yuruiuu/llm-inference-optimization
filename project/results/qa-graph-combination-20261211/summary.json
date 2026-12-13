@@ -1,0 +1,134 @@
+{
+  "default/direct": {
+    "short_ttft_p95_ms": 2108.4355,
+    "long_ttft_p95_ms": 2362.1335,
+    "goodput_rps": 0.964,
+    "success": 94,
+    "throughput_rps": 1.97,
+    "short_ttft_repetitions_ms": [
+      2335.86,
+      1881.011
+    ],
+    "long_ttft_repetitions_ms": [
+      2574.513,
+      2149.754
+    ],
+    "groups": {
+      "short": {
+        "slo_pass": 46,
+        "n": 64,
+        "tpot_p95_ms": 17.607,
+        "mean_output_tokens": 41.25,
+        "reference_token_f1": 0.1960832877546904,
+        "max_gateway_queue_ms": 0
+      },
+      "long": {
+        "slo_pass": 0,
+        "n": 30,
+        "tpot_p95_ms": 61.2515,
+        "mean_output_tokens": 49.266666666666666,
+        "reference_token_f1": 0.3092756325410559,
+        "max_gateway_queue_ms": 0
+      }
+    }
+  },
+  "default/gateway": {
+    "short_ttft_p95_ms": 854.9265,
+    "long_ttft_p95_ms": 3953.0005,
+    "goodput_rps": 1.1099999999999999,
+    "success": 94,
+    "throughput_rps": 1.9695,
+    "short_ttft_repetitions_ms": [
+      920.089,
+      789.764
+    ],
+    "long_ttft_repetitions_ms": [
+      4085.444,
+      3820.557
+    ],
+    "groups": {
+      "short": {
+        "slo_pass": 45,
+        "n": 64,
+        "tpot_p95_ms": 33.15,
+        "mean_output_tokens": 40.171875,
+        "reference_token_f1": 0.20227514061647403,
+        "max_gateway_queue_ms": 0.215
+      },
+      "long": {
+        "slo_pass": 8,
+        "n": 30,
+        "tpot_p95_ms": 41.685,
+        "mean_output_tokens": 48.93333333333333,
+        "reference_token_f1": 0.30833009756055973,
+        "max_gateway_queue_ms": 3313.397
+      }
+    }
+  },
+  "compact/direct": {
+    "short_ttft_p95_ms": 2081.1035,
+    "long_ttft_p95_ms": 2331.9795000000004,
+    "goodput_rps": 0.9865,
+    "success": 94,
+    "throughput_rps": 1.9735,
+    "short_ttft_repetitions_ms": [
+      2284.129,
+      1878.078
+    ],
+    "long_ttft_repetitions_ms": [
+      2525.771,
+      2138.188
+    ],
+    "groups": {
+      "short": {
+        "slo_pass": 46,
+        "n": 64,
+        "tpot_p95_ms": 17.375,
+        "mean_output_tokens": 40.234375,
+        "reference_token_f1": 0.20011572560102403,
+        "max_gateway_queue_ms": 0
+      },
+      "long": {
+        "slo_pass": 1,
+        "n": 30,
+        "tpot_p95_ms": 90.291,
+        "mean_output_tokens": 48.06666666666667,
+        "reference_token_f1": 0.3186674338870979,
+        "max_gateway_queue_ms": 0
+      }
+    }
+  },
+  "compact/gateway": {
+    "short_ttft_p95_ms": 860.0685000000001,
+    "long_ttft_p95_ms": 3988.6719999999996,
+    "goodput_rps": 1.071,
+    "success": 94,
+    "throughput_rps": 1.9729999999999999,
+    "short_ttft_repetitions_ms": [
+      788.552,
+      931.585
+    ],
+    "long_ttft_repetitions_ms": [
+      3532.355,
+      4444.989
+    ],
+    "groups": {
+      "short": {
+        "slo_pass": 44,
+        "n": 64,
+        "tpot_p95_ms": 31.592,
+        "mean_output_tokens": 39.9375,
+        "reference_token_f1": 0.2014256902828998,
+        "max_gateway_queue_ms": 0.131
+      },
+      "long": {
+        "slo_pass": 7,
+        "n": 30,
+        "tpot_p95_ms": 42.1285,
+        "mean_output_tokens": 49.03333333333333,
+        "reference_token_f1": 0.31154052310749186,
+        "max_gateway_queue_ms": 3813.916
+      }
+    }
+  }
+}

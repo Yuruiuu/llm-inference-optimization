@@ -1,0 +1,31 @@
+{
+  "capacity": 8,
+  "long_limit": 2,
+  "long_threshold": 1024,
+  "aging_s": 0.75,
+  "short_reserve": 1024,
+  "budgets": [
+    9000,
+    12000
+  ],
+  "calibration_repetitions": [
+    1,
+    2
+  ],
+  "evaluation_repetitions": [
+    1,
+    2,
+    3
+  ],
+  "scenarios": [
+    "mixed",
+    "burst",
+    "heldout"
+  ],
+  "evaluation_variants": [
+    "direct",
+    "length",
+    "budget",
+    "adaptive"
+  ]
+}

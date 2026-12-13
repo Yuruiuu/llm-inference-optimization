@@ -1,0 +1,41 @@
+{
+  "ready_s": 77.168,
+  "capture_s": 6,
+  "capture_gib": 0.22,
+  "project_gpu_mib_after_ready": 28622,
+  "kv_tokens": 236512,
+  "compilation_config": {
+    "level": 3,
+    "custom_ops": [
+      "none"
+    ],
+    "splitting_ops": [
+      "vllm.unified_attention",
+      "vllm.unified_attention_with_output"
+    ],
+    "use_inductor": true,
+    "compile_sizes": [],
+    "use_cudagraph": true,
+    "cudagraph_num_of_warmups": 1,
+    "cudagraph_capture_sizes": [
+      512,
+      448,
+      384,
+      320,
+      256,
+      192,
+      128,
+      96,
+      64,
+      32,
+      24,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "max_capture_size": 512
+  },
+  "readiness_check_interval_s": 1
+}

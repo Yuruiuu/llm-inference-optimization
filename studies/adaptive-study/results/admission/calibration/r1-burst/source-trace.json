@@ -1,0 +1,82 @@
+[
+  {
+    "id": "short-573005b9947a6a140053cf6b",
+    "arrival_s": 0.12
+  },
+  {
+    "id": "short-57295a116aef051400154d47",
+    "arrival_s": 0.84
+  },
+  {
+    "id": "short-56de1645cffd8e1900b4b5d0",
+    "arrival_s": 1.56
+  },
+  {
+    "id": "long-622b577978afc1346c315f98a18678c8e6d5ccbf82511f74",
+    "arrival_s": 1.74
+  },
+  {
+    "id": "long-ce720011515773e6bd7b4b355c52a7215ad2920f18a1ec14",
+    "arrival_s": 1.755
+  },
+  {
+    "id": "long-37dfd65b9a8316b9569875b8bcfc5a8bd65e044a88b2e894",
+    "arrival_s": 1.77
+  },
+  {
+    "id": "long-c6d0de0391867185e00e945075301d33fc1c5c05d2a7d082",
+    "arrival_s": 1.785
+  },
+  {
+    "id": "short-56f811bdaef2371900625da3",
+    "arrival_s": 2.28
+  },
+  {
+    "id": "short-56bebbbf3aeaaa14008c9319",
+    "arrival_s": 3.0
+  },
+  {
+    "id": "short-572957361d046914007792d3",
+    "arrival_s": 3.72
+  },
+  {
+    "id": "short-5726c7a85951b619008f7de1",
+    "arrival_s": 4.44
+  },
+  {
+    "id": "short-572655e5f1498d1400e8dc5e",
+    "arrival_s": 5.16
+  },
+  {
+    "id": "long-edbbdb9727c3a51310d24895d08c5a90673cb9d514770878",
+    "arrival_s": 5.22
+  },
+  {
+    "id": "long-60c66572f28b071899547f0aa0b4a271969c3b153e96406b",
+    "arrival_s": 5.235
+  },
+  {
+    "id": "long-470018af720bc15decf8f7a9643250c9a6548c8efeb394cd",
+    "arrival_s": 5.25
+  },
+  {
+    "id": "long-74334862b5d8e2a02deb3c24aa90d5339e443fbc412453b8",
+    "arrival_s": 5.265
+  },
+  {
+    "id": "short-56e761d037bdd419002c3f14",
+    "arrival_s": 5.88
+  },
+  {
+    "id": "short-56f8a4e99e9bad19000a0255",
+    "arrival_s": 6.6
+  },
+  {
+    "id": "short-5728303e4b864d19001646ae",
+    "arrival_s": 7.32
+  },
+  {
+    "id": "short-56f89a959b226e1400dd0c9f",
+    "arrival_s": 8.04
+  }
+]

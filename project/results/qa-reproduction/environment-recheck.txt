@@ -1,0 +1,41 @@
+No broken requirements found.
+INFO 12-11 15:43:47 [__init__.py:239] Automatically detected platform cuda.
+torch: 2.6.0+cu124 vLLM: 0.8.5 GPU: NVIDIA A100 80GB PCIe
+VERIFIED .gitattributes
+VERIFIED LICENSE
+VERIFIED README.md
+VERIFIED config.json
+VERIFIED configuration.json
+VERIFIED generation_config.json
+VERIFIED merges.txt
+VERIFIED model-00001-of-00004.safetensors
+VERIFIED model-00002-of-00004.safetensors
+VERIFIED model-00003-of-00004.safetensors
+VERIFIED model-00004-of-00004.safetensors
+VERIFIED model.safetensors.index.json
+VERIFIED tokenizer.json
+VERIFIED tokenizer_config.json
+VERIFIED vocab.json
+{
+  "seed": 4729,
+  "tokenizer": "models/Qwen2.5-7B-Instruct",
+  "sources": {
+    "squad-dev.json": {
+      "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json",
+      "sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+    },
+    "multifieldqa_en.jsonl": {
+      "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/main/data.zip#data/multifieldqa_en.jsonl",
+      "sha256": "0aac182fd317dcf6d74f8e1e0f3e61029407435346c2e0b3ff9fb45ae49c5c3f"
+    }
+  },
+  "counts": {
+    "calibration/short": 12,
+    "evaluation/short": 60,
+    "calibration/long": 12,
+    "evaluation/long": 31
+  },
+  "construction": "One question per unique source passage. Full contexts only. Eligibility by Qwen chat template token count."
+}
+Exact byte-for-byte match for rebuilt workload and manifest.
+2026-12-11T15:45:53+08:00

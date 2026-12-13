@@ -1,0 +1,5 @@
+vllm==0.8.5
+transformers==4.51.3
+huggingface-hub<1
+ray==2.48.0
+mistral-common==1.8.5

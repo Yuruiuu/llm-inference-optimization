@@ -1,0 +1,231 @@
+{
+  "time": "2026-12-08T22:26:11.751909+08:00",
+  "purpose": "functional smoke test; not a performance benchmark",
+  "config": {
+    "model": "models/Qwen2.5-7B-Instruct",
+    "served_model_name": "course-baseline",
+    "host": "127.0.0.1",
+    "port": 8108,
+    "dtype": "bfloat16",
+    "gpu_memory_utilization": 0.4,
+    "max_model_len": 8192,
+    "max_num_seqs": 32,
+    "seed": 42,
+    "generation_config": "vllm"
+  },
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "course-baseline",
+        "object": "model",
+        "created": 1796739971,
+        "owned_by": "vllm",
+        "root": "/data/lyr/llm-serving-project/models/Qwen2.5-7B-Instruct",
+        "parent": null,
+        "max_model_len": 8192,
+        "permission": [
+          {
+            "id": "modelperm-147bd75f9fc14f18bfa264d1181b46b4",
+            "object": "model_permission",
+            "created": 1796739971,
+            "allow_create_engine": false,
+            "allow_sampling": true,
+            "allow_logprobs": true,
+            "allow_search_indices": false,
+            "allow_view": true,
+            "allow_fine_tuning": false,
+            "organization": "*",
+            "group": null,
+            "is_blocking": false
+          }
+        ]
+      }
+    ]
+  },
+  "single": {
+    "prompt": "请用一句话解释什么是大语言模型推理。",
+    "elapsed_s": 1.6804705150425434,
+    "response": {
+      "id": "chatcmpl-599cddc12c4943d5bf80089443ec9f91",
+      "object": "chat.completion",
+      "created": 1796739972,
+      "model": "course-baseline",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "reasoning_content": null,
+            "content": "大语言模型推理是指大型语言模型通过其训练获得的广泛知识和模式识别能力，对给定问题进行逻辑分析、推断和生成合理回答的过程。",
+            "tool_calls": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop",
+          "stop_reason": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 39,
+        "total_tokens": 76,
+        "completion_tokens": 37,
+        "prompt_tokens_details": null
+      },
+      "prompt_logprobs": null
+    }
+  },
+  "stream": {
+    "ttft_s": 0.2355867624282837,
+    "elapsed_s": 2.89196746237576,
+    "chunks": 96,
+    "text": "在进行性能实验时，为了确保实验结果的有效性和可比性，通常需要保持以下三个条件的一致性：\n\n1. **测试环境的一致性**：这包括硬件配置（如CPU型号、内存大小、硬盘类型等）、操作系统版本、网络环境（带宽、延迟等）以及软件环境（如数据库版本、中间件版本等）。保持这些条件的一致性可以避免因外部环境变化导致的性能差异，从而更",
+    "done": true
+  },
+  "concurrent": [
+    {
+      "prompt": "只输出算式的答案：2+3等于多少？",
+      "elapsed_s": 0.08795236237347126,
+      "response": {
+        "id": "chatcmpl-500a3736c914452ab299d7a9819a68a9",
+        "object": "chat.completion",
+        "created": 1796739976,
+        "model": "course-baseline",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "reasoning_content": null,
+              "content": "5",
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 41,
+          "total_tokens": 43,
+          "completion_tokens": 2,
+          "prompt_tokens_details": null
+        },
+        "prompt_logprobs": null
+      }
+    },
+    {
+      "prompt": "请用一句话解释GPU。",
+      "elapsed_s": 0.8989294786006212,
+      "response": {
+        "id": "chatcmpl-db08fce42e654887b6b1661e03c14790",
+        "object": "chat.completion",
+        "created": 1796739976,
+        "model": "course-baseline",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "reasoning_content": null,
+              "content": "GPU是图形处理单元，主要用于处理图形相关任务，现在也被广泛用于机器学习和深度神经网络的计算加速。",
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35,
+          "total_tokens": 62,
+          "completion_tokens": 27,
+          "prompt_tokens_details": null
+        },
+        "prompt_logprobs": null
+      }
+    },
+    {
+      "prompt": "请用一句话解释请求队列。",
+      "elapsed_s": 0.9652429968118668,
+      "response": {
+        "id": "chatcmpl-f089e3c1b9c348c9ba9319f5377def4b",
+        "object": "chat.completion",
+        "created": 1796739976,
+        "model": "course-baseline",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "reasoning_content": null,
+              "content": "请求队列是一种机制，用于将等待处理的请求按顺序添加到一个队列中，并依次处理队列中的请求。",
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 37,
+          "total_tokens": 66,
+          "completion_tokens": 29,
+          "prompt_tokens_details": null
+        },
+        "prompt_logprobs": null
+      }
+    },
+    {
+      "prompt": "请用一句话解释延迟与吞吐的区别。",
+      "elapsed_s": 0.8201538249850273,
+      "response": {
+        "id": "chatcmpl-a5574ac6ea91490e9802953161798831",
+        "object": "chat.completion",
+        "created": 1796739976,
+        "model": "course-baseline",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "reasoning_content": null,
+              "content": "延迟是指完成单个请求所需的时间，而吞吐量是指在一定时间内系统能够处理的请求数量。",
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 39,
+          "total_tokens": 64,
+          "completion_tokens": 25,
+          "prompt_tokens_details": null
+        },
+        "prompt_logprobs": null
+      }
+    }
+  ],
+  "invalid_model": {
+    "status": 404,
+    "body": {
+      "object": "error",
+      "message": "The model `nonexistent-model` does not exist.",
+      "type": "NotFoundError",
+      "param": null,
+      "code": 404
+    }
+  },
+  "invalid_request": {
+    "status": 400,
+    "body": {
+      "object": "error",
+      "message": "max_tokens must be at least 1, got -1.",
+      "type": "BadRequestError",
+      "param": null,
+      "code": 400
+    }
+  },
+  "passed": true
+}

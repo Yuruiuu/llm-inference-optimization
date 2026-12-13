@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "order": [
+    "length",
+    "budget",
+    "reserve",
+    "protect",
+    "adaptive"
+  ]
+}

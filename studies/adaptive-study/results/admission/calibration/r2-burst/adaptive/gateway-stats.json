@@ -1,0 +1,32 @@
+{
+  "before": {
+    "admitted": 20,
+    "first_content_releases": 20,
+    "completion_releases": 0,
+    "aged_long_dispatches": 3,
+    "long_budget_blocks": 14,
+    "short_budget_blocks": 0,
+    "reserve_blocks": 2,
+    "peak_prefill_tokens": 8748,
+    "peak_running": 7,
+    "running": 0,
+    "running_long": 0,
+    "pending": 0,
+    "prefill_tokens": 0
+  },
+  "after": {
+    "admitted": 40,
+    "first_content_releases": 40,
+    "completion_releases": 0,
+    "aged_long_dispatches": 5,
+    "long_budget_blocks": 26,
+    "short_budget_blocks": 0,
+    "reserve_blocks": 9,
+    "peak_prefill_tokens": 8748,
+    "peak_running": 7,
+    "running": 0,
+    "running_long": 0,
+    "pending": 0,
+    "prefill_tokens": 0
+  }
+}

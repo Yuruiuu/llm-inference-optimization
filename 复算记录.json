@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "upstream_data_sha256": [
+    "squad-dev.json",
+    "multifieldqa_en.jsonl"
+  ],
+  "matching_replay_summaries": 138,
+  "matching_reports": [
+    "qa-baseline/overview.json",
+    "qa-gateway/calibration-summary.json",
+    "qa-gateway/selection.json",
+    "qa-gateway/evaluation-summary.json",
+    "qa-profiler/trace-summary.json",
+    "qa-graph-20261211/summary.json",
+    "qa-graph-20261211/profile-summary.json",
+    "qa-graph-combination-20261211/summary.json",
+    "qa-output-check/summary.json",
+    "qa-output-check/paired-outputs.jsonl",
+    "studies/adaptive-study/results/admission/summary.json",
+    "studies/adaptive-study/results/admission/repetitions.csv",
+    "studies/adaptive-study/results/admission/output-check.json",
+    "studies/factorial-study/results/factorial/summary.json",
+    "studies/factorial-study/results/factorial/repetitions.csv",
+    "studies/factorial-study/results/factorial/priority-windows.csv",
+    "studies/factorial-study/results/factorial/output-check.json"
+  ],
+  "matching_analysis_artifacts": 17
+}

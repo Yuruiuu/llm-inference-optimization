@@ -1,0 +1,119 @@
+{
+  "time": "2026-12-11T15:38:13.052559+08:00",
+  "scenario": "burst",
+  "rep": 1,
+  "slo": {
+    "short": {
+      "ttft_ms": 200,
+      "tpot_ms": 30
+    },
+    "long": {
+      "ttft_ms": 1000,
+      "tpot_ms": 30
+    }
+  },
+  "seconds": 3.215,
+  "groups": {
+    "all": {
+      "n": 8,
+      "success": 8,
+      "slo_pass": 0,
+      "slo_pass_pct": 0.0,
+      "goodput_rps": 0.0,
+      "ttft_ms": {
+        "p50": 1334.202,
+        "p95": 2143.801,
+        "p99": 2143.801
+      },
+      "tpot_ms": {
+        "p50": 15.349,
+        "p95": 41.833,
+        "p99": 41.833
+      },
+      "e2e_ms": {
+        "p50": 2572.065,
+        "p95": 3115.084,
+        "p99": 3115.084
+      },
+      "output_tokens_p50": 49,
+      "dispatch_lag_p95_ms": 1.835
+    },
+    "short": {
+      "n": 3,
+      "success": 3,
+      "slo_pass": 0,
+      "slo_pass_pct": 0.0,
+      "goodput_rps": 0.0,
+      "ttft_ms": {
+        "p50": 1334.202,
+        "p95": 2084.003,
+        "p99": 2084.003
+      },
+      "tpot_ms": {
+        "p50": 15.136,
+        "p95": 15.349,
+        "p99": 15.349
+      },
+      "e2e_ms": {
+        "p50": 2084.059,
+        "p95": 2912.222,
+        "p99": 2912.222
+      },
+      "output_tokens_p50": 49,
+      "dispatch_lag_p95_ms": 1.043
+    },
+    "long": {
+      "n": 5,
+      "success": 5,
+      "slo_pass": 0,
+      "slo_pass_pct": 0.0,
+      "goodput_rps": 0.0,
+      "ttft_ms": {
+        "p50": 1764.782,
+        "p95": 2143.801,
+        "p99": 2143.801
+      },
+      "tpot_ms": {
+        "p50": 35.271,
+        "p95": 41.833,
+        "p99": 41.833
+      },
+      "e2e_ms": {
+        "p50": 2900.961,
+        "p95": 3115.084,
+        "p99": 3115.084
+      },
+      "output_tokens_p50": 49,
+      "dispatch_lag_p95_ms": 1.835
+    }
+  },
+  "throughput_rps": 2.488,
+  "output_tokens_per_s": 107.307,
+  "server_mean_ms": {
+    "queue": {
+      "count": 8.0,
+      "mean_ms": 380.935
+    },
+    "prefill": {
+      "count": 8.0,
+      "mean_ms": 639.265
+    },
+    "decode": {
+      "count": 8.0,
+      "mean_ms": 1065.51
+    }
+  },
+  "prefix_cache": {
+    "queries": 1760,
+    "hits": 21
+  },
+  "max_gauges": {
+    "num_requests_running": 8.0,
+    "num_requests_waiting": 3.0,
+    "gpu_cache_usage_perc": 0.11859017724259235
+  },
+  "gpu_util_pct": {
+    "mean": 71.25,
+    "max": 100.0
+  }
+}

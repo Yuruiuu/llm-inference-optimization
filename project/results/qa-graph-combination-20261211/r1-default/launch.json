@@ -1,0 +1,29 @@
+{
+  "command": [
+    "/data/lyr/llm-serving-project/.venv/bin/python",
+    "-m",
+    "vllm.entrypoints.openai.api_server",
+    "--model",
+    "/data/lyr/llm-serving-project/models/Qwen2.5-7B-Instruct",
+    "--served-model-name",
+    "course-baseline",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8108",
+    "--dtype",
+    "bfloat16",
+    "--gpu-memory-utilization",
+    "0.4",
+    "--max-model-len",
+    "8192",
+    "--max-num-seqs",
+    "32",
+    "--seed",
+    "42",
+    "--generation-config",
+    "vllm"
+  ],
+  "profile_enabled": false,
+  "date": "2026-12-11T10:53:34.570600+08:00"
+}

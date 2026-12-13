@@ -1,0 +1,182 @@
+[
+  {
+    "id": "short-572a0bafaf94a219006aa768",
+    "arrival_s": 0.13326,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5730c6d3b54a4f140068cc4d",
+    "arrival_s": 0.76697,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5733a2a9d058e614000b5f2b",
+    "arrival_s": 1.25463,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-56e77c6737bdd419002c401f",
+    "arrival_s": 1.89263,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-570963a5200fba1400367f34",
+    "arrival_s": 2.46149,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-0e2b2bc81542b95fb86a7fe76cf11c52316937c9aac9123e",
+    "arrival_s": 2.62,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-235a5c99cd7fae9e2b410ad99c1b1fafea43799d3f1138a8",
+    "arrival_s": 2.645,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-45e06726b160cfb851e2179017f90e37f4f4dec62f346e33",
+    "arrival_s": 2.67,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-c93a8eb62278ce7c575ba542b2bcd5e610fa15035906463c",
+    "arrival_s": 2.695,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-c6eba7d0323b89bbdb0fbad233543848add08dcbfcbd875b",
+    "arrival_s": 2.72,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-0e9a32e0989483442381f0195e620fea8c5538e42f130bdb",
+    "arrival_s": 2.745,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5726a4a9708984140094ccb9",
+    "arrival_s": 2.92084,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-57300911947a6a140053cfb8",
+    "arrival_s": 3.66325,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5729735c3f37b319004783fc",
+    "arrival_s": 4.12966,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5729046aaf94a219006a9f50",
+    "arrival_s": 4.68922,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-56e16182e3433e1400422e29",
+    "arrival_s": 5.41732,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5726fe95dd62a815002e9732",
+    "arrival_s": 5.87617,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-56e20a27cd28a01900c67c25",
+    "arrival_s": 6.53333,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5725ef6838643c19005acece",
+    "arrival_s": 7.02653,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-572867d72ca10214002da2ff",
+    "arrival_s": 7.71907,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-79ffdceb9859803e365c3de5d24c187ed06b15f04d04ae6a",
+    "arrival_s": 8.07,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-94ccf4d54b36e7e9d4aa594a7bc426528630a5b8aff296a4",
+    "arrival_s": 8.095,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-ac42a5a54b029a05be6e6e13d9001a81761d7b40ad1edfe2",
+    "arrival_s": 8.12,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-67dd297408f3d52f22ede88df0b62644dac86da77f009e71",
+    "arrival_s": 8.145,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-101225d103936ad083c5da47c3dce73ce569b62cbaa093bd",
+    "arrival_s": 8.17,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-57264684708984140094c124",
+    "arrival_s": 8.18811,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "long-d70ca68d05af951cd8ff2052095597d1b4dca557bfb0b40b",
+    "arrival_s": 8.195,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-56e11cedcd28a01900c675e7",
+    "arrival_s": 8.76855,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-57097051ed30961900e84134",
+    "arrival_s": 9.40017,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5729f3883f37b319004785f5",
+    "arrival_s": 9.97161,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-57377aac1c4567190057447a",
+    "arrival_s": 10.62862,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-573399b54776f41900660e64",
+    "arrival_s": 11.20252,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-56d6edd00d65d21400198251",
+    "arrival_s": 11.74246,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-56e1ddfce3433e14004231d5",
+    "arrival_s": 12.32465,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-5730b4282461fd1900a9cfc5",
+    "arrival_s": 12.85131,
+    "cache_tag": "55bf2eb90c4e5808"
+  },
+  {
+    "id": "short-573330444776f4190066075c",
+    "arrival_s": 13.37881,
+    "cache_tag": "55bf2eb90c4e5808"
+  }
+]

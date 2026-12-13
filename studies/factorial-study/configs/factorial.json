@@ -1,0 +1,10 @@
+{
+  "capacity": 8,
+  "long_limit": 2,
+  "long_threshold": 1024,
+  "aging_s": 0.75,
+  "short_reserve": 1024,
+  "prefill_budget": 9000,
+  "variants": ["length", "budget", "reserve", "protect", "adaptive"],
+  "blocks": [[1, "burst"], [1, "heldout"], [2, "heldout"], [2, "burst"], [3, "burst"], [3, "heldout"]]
+}

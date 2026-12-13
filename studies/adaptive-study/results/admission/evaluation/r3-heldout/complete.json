@@ -1,0 +1,9 @@
+{
+  "status": "success",
+  "order": [
+    "direct",
+    "length",
+    "budget",
+    "adaptive"
+  ]
+}

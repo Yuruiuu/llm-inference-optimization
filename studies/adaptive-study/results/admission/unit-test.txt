@@ -1,0 +1,13 @@
+test_empty_stream (__main__.FirstContentTest) ... ok
+test_fragmented_utf8_stream (__main__.FirstContentTest) ... ok
+test_aging_timer_wakes_without_another_request (__main__.SchedulerTest) ... ok
+test_budget_never_accepts_an_impossible_request (__main__.SchedulerTest) ... ok
+test_cancelled_waiter_and_exception_release_once (__main__.SchedulerTest) ... ok
+test_first_content_returns_tokens_but_keeps_stream_slot (__main__.SchedulerTest) ... ok
+test_protects_a_waiting_long_request_when_budget_drains (__main__.SchedulerTest) ... ok
+test_reserve_protects_active_short_streams (__main__.SchedulerTest) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.083s
+
+OK

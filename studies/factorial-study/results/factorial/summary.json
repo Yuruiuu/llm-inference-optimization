@@ -1,0 +1,1334 @@
+{
+  "burst": {
+    "strategies": {
+      "length": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 29,
+        "success": 108,
+        "goodput_rps": 0.483,
+        "goodput_values": [
+          1.22,
+          0.483,
+          0.214
+        ],
+        "throughput_rps": 2.171,
+        "algorithm_counters": {
+          "first_content_releases": 0,
+          "completion_releases": 0,
+          "aged_long_dispatches": 0,
+          "long_budget_blocks": 0,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 0
+        },
+        "peak_prefill_tokens": 0,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 1195.574,
+          "ttft_p95_values_ms": [
+            935.23,
+            1244.407,
+            1195.574
+          ],
+          "tpot_p95_ms": 57.015,
+          "slo_pass": 26,
+          "ttft_slo_pass": 40,
+          "requests": 72,
+          "gateway_wait_p95_ms": 0.141,
+          "max_gateway_wait_ms": 0.178
+        },
+        "long": {
+          "ttft_p95_ms": 5726.761,
+          "ttft_p95_values_ms": [
+            2905.739,
+            5726.761,
+            7692.759
+          ],
+          "tpot_p95_ms": 37.529,
+          "slo_pass": 3,
+          "ttft_slo_pass": 7,
+          "requests": 36,
+          "gateway_wait_p95_ms": 4565.917,
+          "max_gateway_wait_ms": 6567.179
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 1.2954,
+            "sum": 3.8157
+          },
+          "short_queue_ms_times_requests": {
+            "median": 1.2954,
+            "sum": 3.8157
+          },
+          "protection_block_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "protection_and_short_queue_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 0
+          },
+          "aged_long_dispatch_events": {
+            "median": 8,
+            "sum": 24
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 0,
+            "sum": 0
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 0,
+            "sum": 0
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 11,
+            "sum": 32
+          },
+          "next_short_admit_with_pending_median_ms": null
+        }
+      },
+      "budget": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 21,
+        "success": 108,
+        "goodput_rps": 0.393,
+        "goodput_values": [
+          0.924,
+          0.393,
+          0.117
+        ],
+        "throughput_rps": 2.356,
+        "algorithm_counters": {
+          "first_content_releases": 108,
+          "completion_releases": 0,
+          "aged_long_dispatches": 22,
+          "long_budget_blocks": 60,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 0
+        },
+        "peak_prefill_tokens": 8736,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 2426.758,
+          "ttft_p95_values_ms": [
+            523.77,
+            2426.758,
+            5669.092
+          ],
+          "tpot_p95_ms": 84.069,
+          "slo_pass": 21,
+          "ttft_slo_pass": 27,
+          "requests": 72,
+          "gateway_wait_p95_ms": 1877.698,
+          "max_gateway_wait_ms": 5163.388
+        },
+        "long": {
+          "ttft_p95_ms": 4545.874,
+          "ttft_p95_values_ms": [
+            2122.558,
+            4545.874,
+            5193.712
+          ],
+          "tpot_p95_ms": 83.823,
+          "slo_pass": 0,
+          "ttft_slo_pass": 8,
+          "requests": 36,
+          "gateway_wait_p95_ms": 3597.653,
+          "max_gateway_wait_ms": 4226.823
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 5673.9754,
+            "sum": 17736.5843
+          },
+          "short_queue_ms_times_requests": {
+            "median": 13877.0354,
+            "sum": 66014.7455
+          },
+          "protection_block_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "protection_and_short_queue_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 0
+          },
+          "aged_long_dispatch_events": {
+            "median": 7,
+            "sum": 22
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 5,
+            "sum": 14
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 9,
+            "sum": 27
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 7,
+            "sum": 18
+          },
+          "next_short_admit_with_pending_median_ms": 319.1658463329077
+        }
+      },
+      "reserve": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 16,
+        "success": 108,
+        "goodput_rps": 0.268,
+        "goodput_values": [
+          0.711,
+          0.268,
+          0.117
+        ],
+        "throughput_rps": 2.414,
+        "algorithm_counters": {
+          "first_content_releases": 108,
+          "completion_releases": 0,
+          "aged_long_dispatches": 23,
+          "long_budget_blocks": 63,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 2
+        },
+        "peak_prefill_tokens": 8732,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 2014.328,
+          "ttft_p95_values_ms": [
+            691.035,
+            2014.328,
+            5910.048
+          ],
+          "tpot_p95_ms": 81.955,
+          "slo_pass": 16,
+          "ttft_slo_pass": 23,
+          "requests": 72,
+          "gateway_wait_p95_ms": 1569.723,
+          "max_gateway_wait_ms": 5863.532
+        },
+        "long": {
+          "ttft_p95_ms": 4453.326,
+          "ttft_p95_values_ms": [
+            2515.425,
+            4453.326,
+            5291.775
+          ],
+          "tpot_p95_ms": 81.846,
+          "slo_pass": 0,
+          "ttft_slo_pass": 8,
+          "requests": 36,
+          "gateway_wait_p95_ms": 3538.368,
+          "max_gateway_wait_ms": 4122.642
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 4943.7432,
+            "sum": 18033.2621
+          },
+          "short_queue_ms_times_requests": {
+            "median": 9792.2278,
+            "sum": 65027.1828
+          },
+          "protection_block_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "protection_and_short_queue_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 2
+          },
+          "aged_long_dispatch_events": {
+            "median": 8,
+            "sum": 23
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 4,
+            "sum": 13
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 8,
+            "sum": 27
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 9,
+            "sum": 22
+          },
+          "next_short_admit_with_pending_median_ms": 869.2608792334795
+        }
+      },
+      "protect": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 16,
+        "success": 108,
+        "goodput_rps": 0.4,
+        "goodput_values": [
+          0.567,
+          0.4,
+          0.125
+        ],
+        "throughput_rps": 2.398,
+        "algorithm_counters": {
+          "first_content_releases": 108,
+          "completion_releases": 0,
+          "aged_long_dispatches": 23,
+          "long_budget_blocks": 82,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 0
+        },
+        "peak_prefill_tokens": 8734,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 2395.788,
+          "ttft_p95_values_ms": [
+            897.486,
+            2395.788,
+            5333.991
+          ],
+          "tpot_p95_ms": 86.557,
+          "slo_pass": 16,
+          "ttft_slo_pass": 22,
+          "requests": 72,
+          "gateway_wait_p95_ms": 1827.452,
+          "max_gateway_wait_ms": 4924.303
+        },
+        "long": {
+          "ttft_p95_ms": 3651.64,
+          "ttft_p95_values_ms": [
+            2587.952,
+            3651.64,
+            4290.893
+          ],
+          "tpot_p95_ms": 68.108,
+          "slo_pass": 0,
+          "ttft_slo_pass": 8,
+          "requests": 36,
+          "gateway_wait_p95_ms": 2651.012,
+          "max_gateway_wait_ms": 3108.146
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 6509.6751,
+            "sum": 20866.1664
+          },
+          "short_queue_ms_times_requests": {
+            "median": 14618.1643,
+            "sum": 71813.9222
+          },
+          "protection_block_ms": {
+            "median": 2743.4516,
+            "sum": 9121.5596
+          },
+          "protection_and_short_queue_ms": {
+            "median": 2011.3,
+            "sum": 6873.9869
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 0
+          },
+          "aged_long_dispatch_events": {
+            "median": 7,
+            "sum": 23
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 5,
+            "sum": 20
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 11,
+            "sum": 35
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 5,
+            "sum": 15
+          },
+          "next_short_admit_with_pending_median_ms": 1151.6611883416772
+        }
+      },
+      "adaptive": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 14,
+        "success": 108,
+        "goodput_rps": 0.261,
+        "goodput_values": [
+          0.569,
+          0.261,
+          0.125
+        ],
+        "throughput_rps": 2.353,
+        "algorithm_counters": {
+          "first_content_releases": 108,
+          "completion_releases": 0,
+          "aged_long_dispatches": 21,
+          "long_budget_blocks": 80,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 4
+        },
+        "peak_prefill_tokens": 8765,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 2666.363,
+          "ttft_p95_values_ms": [
+            943.831,
+            2666.363,
+            3764.496
+          ],
+          "tpot_p95_ms": 82.743,
+          "slo_pass": 14,
+          "ttft_slo_pass": 22,
+          "requests": 72,
+          "gateway_wait_p95_ms": 2309.673,
+          "max_gateway_wait_ms": 3457.201
+        },
+        "long": {
+          "ttft_p95_ms": 3901.077,
+          "ttft_p95_values_ms": [
+            2679.956,
+            3901.077,
+            4348.297
+          ],
+          "tpot_p95_ms": 80.288,
+          "slo_pass": 0,
+          "ttft_slo_pass": 8,
+          "requests": 36,
+          "gateway_wait_p95_ms": 2963.055,
+          "max_gateway_wait_ms": 3421.28
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 7405.6741,
+            "sum": 22239.3847
+          },
+          "short_queue_ms_times_requests": {
+            "median": 18915.6492,
+            "sum": 61611.2121
+          },
+          "protection_block_ms": {
+            "median": 3038.1896,
+            "sum": 9992.8695
+          },
+          "protection_and_short_queue_ms": {
+            "median": 2564.2316,
+            "sum": 7965.1027
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 4
+          },
+          "aged_long_dispatch_events": {
+            "median": 6,
+            "sum": 21
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 6,
+            "sum": 21
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 13,
+            "sum": 39
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 4,
+            "sum": 11
+          },
+          "next_short_admit_with_pending_median_ms": 1074.4721852242947
+        }
+      }
+    },
+    "paired_factor_effects": {
+      "short_ttft_p95_ms": {
+        "reserve_when_protection_off": {
+          "median": 167.265,
+          "by_rep": [
+            167.265,
+            -412.43,
+            240.956
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 46.345,
+          "by_rep": [
+            46.345,
+            270.575,
+            -1569.495
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": -30.97,
+          "by_rep": [
+            373.716,
+            -30.97,
+            -335.101
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": 252.796,
+          "by_rep": [
+            252.796,
+            652.035,
+            -2145.552
+          ]
+        },
+        "interaction": {
+          "median": -120.92,
+          "by_rep": [
+            -120.92,
+            683.005,
+            -1810.451
+          ]
+        }
+      },
+      "long_ttft_p95_ms": {
+        "reserve_when_protection_off": {
+          "median": 98.063,
+          "by_rep": [
+            392.867,
+            -92.548,
+            98.063
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 92.004,
+          "by_rep": [
+            92.004,
+            249.437,
+            57.404
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": -894.234,
+          "by_rep": [
+            465.394,
+            -894.234,
+            -902.819
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": -552.249,
+          "by_rep": [
+            164.531,
+            -552.249,
+            -943.478
+          ]
+        },
+        "interaction": {
+          "median": -40.659,
+          "by_rep": [
+            -300.863,
+            341.985,
+            -40.659
+          ]
+        }
+      },
+      "long_wait_p95_ms": {
+        "reserve_when_protection_off": {
+          "median": -59.285,
+          "by_rep": [
+            481.591,
+            -59.285,
+            -104.181
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 312.043,
+          "by_rep": [
+            219.304,
+            312.043,
+            313.134
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": -946.641,
+          "by_rep": [
+            292.56,
+            -946.641,
+            -1118.677
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": -575.313,
+          "by_rep": [
+            30.273,
+            -575.313,
+            -701.362
+          ]
+        },
+        "interaction": {
+          "median": 371.328,
+          "by_rep": [
+            -262.287,
+            371.328,
+            417.315
+          ]
+        }
+      },
+      "short_ttft_pass_pct": {
+        "reserve_when_protection_off": {
+          "median": -4.1667,
+          "by_rep": [
+            -8.3333,
+            -4.1667,
+            -4.1667
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 0.0,
+          "by_rep": [
+            0.0,
+            -4.1667,
+            4.1667
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": -4.1667,
+          "by_rep": [
+            -16.6667,
+            0.0,
+            -4.1667
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": 0.0,
+          "by_rep": [
+            -8.3333,
+            0.0,
+            4.1667
+          ]
+        },
+        "interaction": {
+          "median": 8.3333,
+          "by_rep": [
+            8.3333,
+            0.0,
+            8.3333
+          ]
+        }
+      },
+      "goodput_rps": {
+        "reserve_when_protection_off": {
+          "median": -0.125,
+          "by_rep": [
+            -0.213,
+            -0.125,
+            0.0
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 0.0,
+          "by_rep": [
+            0.002,
+            -0.139,
+            0.0
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": 0.007,
+          "by_rep": [
+            -0.357,
+            0.007,
+            0.008
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": -0.007,
+          "by_rep": [
+            -0.142,
+            -0.007,
+            0.008
+          ]
+        },
+        "interaction": {
+          "median": 0.0,
+          "by_rep": [
+            0.215,
+            -0.014,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "heldout": {
+    "strategies": {
+      "length": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 19,
+        "success": 108,
+        "goodput_rps": 0.349,
+        "goodput_values": [
+          0.366,
+          0.349,
+          0.337
+        ],
+        "throughput_rps": 2.022,
+        "algorithm_counters": {
+          "first_content_releases": 0,
+          "completion_releases": 0,
+          "aged_long_dispatches": 0,
+          "long_budget_blocks": 0,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 0
+        },
+        "peak_prefill_tokens": 0,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 1416.965,
+          "ttft_p95_values_ms": [
+            1679.094,
+            1058.652,
+            1416.965
+          ],
+          "tpot_p95_ms": 57.814,
+          "slo_pass": 17,
+          "ttft_slo_pass": 39,
+          "requests": 72,
+          "gateway_wait_p95_ms": 0.129,
+          "max_gateway_wait_ms": 0.154
+        },
+        "long": {
+          "ttft_p95_ms": 8784.679,
+          "ttft_p95_values_ms": [
+            9967.319,
+            8450.763,
+            8784.679
+          ],
+          "tpot_p95_ms": 54.563,
+          "slo_pass": 2,
+          "ttft_slo_pass": 4,
+          "requests": 36,
+          "gateway_wait_p95_ms": 8045.052,
+          "max_gateway_wait_ms": 9432.334
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 1.329,
+            "sum": 4.0438
+          },
+          "short_queue_ms_times_requests": {
+            "median": 1.329,
+            "sum": 4.0438
+          },
+          "protection_block_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "protection_and_short_queue_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 0
+          },
+          "aged_long_dispatch_events": {
+            "median": 10,
+            "sum": 30
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 0,
+            "sum": 0
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 0,
+            "sum": 0
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 11,
+            "sum": 33
+          },
+          "next_short_admit_with_pending_median_ms": null
+        }
+      },
+      "budget": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 15,
+        "success": 108,
+        "goodput_rps": 0.273,
+        "goodput_values": [
+          0.568,
+          0.202,
+          0.273
+        ],
+        "throughput_rps": 2.46,
+        "algorithm_counters": {
+          "first_content_releases": 108,
+          "completion_releases": 0,
+          "aged_long_dispatches": 26,
+          "long_budget_blocks": 54,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 0
+        },
+        "peak_prefill_tokens": 8736,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 2395.233,
+          "ttft_p95_values_ms": [
+            1619.967,
+            2395.233,
+            2915.288
+          ],
+          "tpot_p95_ms": 88.254,
+          "slo_pass": 15,
+          "ttft_slo_pass": 23,
+          "requests": 72,
+          "gateway_wait_p95_ms": 1792.283,
+          "max_gateway_wait_ms": 2923.793
+        },
+        "long": {
+          "ttft_p95_ms": 5052.016,
+          "ttft_p95_values_ms": [
+            4535.934,
+            5052.016,
+            5422.507
+          ],
+          "tpot_p95_ms": 83.841,
+          "slo_pass": 0,
+          "ttft_slo_pass": 6,
+          "requests": 36,
+          "gateway_wait_p95_ms": 3700.891,
+          "max_gateway_wait_ms": 4341.84
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 6692.8741,
+            "sum": 18575.1486
+          },
+          "short_queue_ms_times_requests": {
+            "median": 14126.1931,
+            "sum": 44684.1047
+          },
+          "protection_block_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "protection_and_short_queue_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 0
+          },
+          "aged_long_dispatch_events": {
+            "median": 8,
+            "sum": 26
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 5,
+            "sum": 16
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 12,
+            "sum": 34
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 5,
+            "sum": 15
+          },
+          "next_short_admit_with_pending_median_ms": 552.9033895581961
+        }
+      },
+      "reserve": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 14,
+        "success": 108,
+        "goodput_rps": 0.254,
+        "goodput_values": [
+          0.496,
+          0.19,
+          0.254
+        ],
+        "throughput_rps": 2.286,
+        "algorithm_counters": {
+          "first_content_releases": 108,
+          "completion_releases": 0,
+          "aged_long_dispatches": 27,
+          "long_budget_blocks": 37,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 1
+        },
+        "peak_prefill_tokens": 8818,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 3115.498,
+          "ttft_p95_values_ms": [
+            1606.958,
+            3115.498,
+            6394.448
+          ],
+          "tpot_p95_ms": 98.723,
+          "slo_pass": 14,
+          "ttft_slo_pass": 21,
+          "requests": 72,
+          "gateway_wait_p95_ms": 2566.403,
+          "max_gateway_wait_ms": 6295.374
+        },
+        "long": {
+          "ttft_p95_ms": 5548.35,
+          "ttft_p95_values_ms": [
+            4588.249,
+            5548.35,
+            5992.836
+          ],
+          "tpot_p95_ms": 102.486,
+          "slo_pass": 0,
+          "ttft_slo_pass": 6,
+          "requests": 36,
+          "gateway_wait_p95_ms": 4288.649,
+          "max_gateway_wait_ms": 4814.903
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 9765.5788,
+            "sum": 25507.5859
+          },
+          "short_queue_ms_times_requests": {
+            "median": 28822.3433,
+            "sum": 96363.8585
+          },
+          "protection_block_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "protection_and_short_queue_ms": {
+            "median": 0.0,
+            "sum": 0.0
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 1
+          },
+          "aged_long_dispatch_events": {
+            "median": 9,
+            "sum": 27
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 7,
+            "sum": 22
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 15,
+            "sum": 41
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 3,
+            "sum": 10
+          },
+          "next_short_admit_with_pending_median_ms": 170.76704744249582
+        }
+      },
+      "protect": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 12,
+        "success": 108,
+        "goodput_rps": 0.251,
+        "goodput_values": [
+          0.354,
+          0.187,
+          0.251
+        ],
+        "throughput_rps": 2.26,
+        "algorithm_counters": {
+          "first_content_releases": 108,
+          "completion_releases": 0,
+          "aged_long_dispatches": 29,
+          "long_budget_blocks": 68,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 0
+        },
+        "peak_prefill_tokens": 8734,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 4043.237,
+          "ttft_p95_values_ms": [
+            3778.179,
+            4043.237,
+            7961.778
+          ],
+          "tpot_p95_ms": 91.798,
+          "slo_pass": 12,
+          "ttft_slo_pass": 16,
+          "requests": 72,
+          "gateway_wait_p95_ms": 3957.337,
+          "max_gateway_wait_ms": 7877.594
+        },
+        "long": {
+          "ttft_p95_ms": 5577.436,
+          "ttft_p95_values_ms": [
+            4592.168,
+            5593.307,
+            5577.436
+          ],
+          "tpot_p95_ms": 101.952,
+          "slo_pass": 0,
+          "ttft_slo_pass": 3,
+          "requests": 36,
+          "gateway_wait_p95_ms": 4411.46,
+          "max_gateway_wait_ms": 4476.429
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 10676.0695,
+            "sum": 31952.974
+          },
+          "short_queue_ms_times_requests": {
+            "median": 43482.1196,
+            "sum": 168445.3037
+          },
+          "protection_block_ms": {
+            "median": 4800.6011,
+            "sum": 12436.4361
+          },
+          "protection_and_short_queue_ms": {
+            "median": 4677.3876,
+            "sum": 11960.609
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 0
+          },
+          "aged_long_dispatch_events": {
+            "median": 10,
+            "sum": 29
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 10,
+            "sum": 28
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 17,
+            "sum": 52
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 1,
+            "sum": 4
+          },
+          "next_short_admit_with_pending_median_ms": 2280.42546287179
+        }
+      },
+      "adaptive": {
+        "repetitions": 3,
+        "requests": 108,
+        "slo_pass": 11,
+        "success": 108,
+        "goodput_rps": 0.234,
+        "goodput_values": [
+          0.241,
+          0.198,
+          0.234
+        ],
+        "throughput_rps": 2.17,
+        "algorithm_counters": {
+          "first_content_releases": 108,
+          "completion_releases": 0,
+          "aged_long_dispatches": 30,
+          "long_budget_blocks": 73,
+          "short_budget_blocks": 0,
+          "reserve_blocks": 1
+        },
+        "peak_prefill_tokens": 8765,
+        "peak_running": 8,
+        "short": {
+          "ttft_p95_ms": 8544.684,
+          "ttft_p95_values_ms": [
+            8544.684,
+            3816.916,
+            9693.951
+          ],
+          "tpot_p95_ms": 134.423,
+          "slo_pass": 11,
+          "ttft_slo_pass": 15,
+          "requests": 72,
+          "gateway_wait_p95_ms": 8216.155,
+          "max_gateway_wait_ms": 10108.254
+        },
+        "long": {
+          "ttft_p95_ms": 5427.629,
+          "ttft_p95_values_ms": [
+            5427.629,
+            5021.908,
+            6600.775
+          ],
+          "tpot_p95_ms": 124.078,
+          "slo_pass": 0,
+          "ttft_slo_pass": 4,
+          "requests": 36,
+          "gateway_wait_p95_ms": 4417.769,
+          "max_gateway_wait_ms": 5299.512
+        },
+        "queue_evidence": {
+          "short_queue_nonempty_ms": {
+            "median": 12121.8003,
+            "sum": 34898.8524
+          },
+          "short_queue_ms_times_requests": {
+            "median": 101372.9248,
+            "sum": 253487.2331
+          },
+          "protection_block_ms": {
+            "median": 5295.6582,
+            "sum": 14413.508
+          },
+          "protection_and_short_queue_ms": {
+            "median": 5241.2407,
+            "sum": 14051.5179
+          },
+          "reserve_block_attempts": {
+            "median": 0,
+            "sum": 1
+          },
+          "aged_long_dispatch_events": {
+            "median": 10,
+            "sum": 30
+          },
+          "aged_long_dispatch_with_short_pending": {
+            "median": 10,
+            "sum": 28
+          },
+          "short_ttft_miss_with_queue_at_least_slo": {
+            "median": 18,
+            "sum": 53
+          },
+          "short_ttft_miss_with_queue_below_slo": {
+            "median": 1,
+            "sum": 4
+          },
+          "next_short_admit_with_pending_median_ms": 2318.7583228573203
+        }
+      }
+    },
+    "paired_factor_effects": {
+      "short_ttft_p95_ms": {
+        "reserve_when_protection_off": {
+          "median": 720.265,
+          "by_rep": [
+            -13.009,
+            720.265,
+            3479.16
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 1732.173,
+          "by_rep": [
+            4766.505,
+            -226.321,
+            1732.173
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": 2158.212,
+          "by_rep": [
+            2158.212,
+            1648.004,
+            5046.49
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": 3299.503,
+          "by_rep": [
+            6937.726,
+            701.418,
+            3299.503
+          ]
+        },
+        "interaction": {
+          "median": -946.586,
+          "by_rep": [
+            4779.514,
+            -946.586,
+            -1746.987
+          ]
+        }
+      },
+      "long_ttft_p95_ms": {
+        "reserve_when_protection_off": {
+          "median": 496.334,
+          "by_rep": [
+            52.315,
+            496.334,
+            570.329
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 835.461,
+          "by_rep": [
+            835.461,
+            -571.399,
+            1023.339
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": 154.929,
+          "by_rep": [
+            56.234,
+            541.291,
+            154.929
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": 607.939,
+          "by_rep": [
+            839.38,
+            -526.442,
+            607.939
+          ]
+        },
+        "interaction": {
+          "median": 453.01,
+          "by_rep": [
+            783.146,
+            -1067.733,
+            453.01
+          ]
+        }
+      },
+      "long_wait_p95_ms": {
+        "reserve_when_protection_off": {
+          "median": 473.063,
+          "by_rep": [
+            -17.106,
+            620.58,
+            473.063
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 753.796,
+          "by_rep": [
+            753.796,
+            -586.534,
+            823.083
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": 134.589,
+          "by_rep": [
+            -36.918,
+            743.391,
+            134.589
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": 484.609,
+          "by_rep": [
+            733.984,
+            -463.723,
+            484.609
+          ]
+        },
+        "interaction": {
+          "median": 350.02,
+          "by_rep": [
+            770.902,
+            -1207.114,
+            350.02
+          ]
+        }
+      },
+      "short_ttft_pass_pct": {
+        "reserve_when_protection_off": {
+          "median": -4.1667,
+          "by_rep": [
+            -8.3333,
+            -4.1667,
+            4.1667
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": 0.0,
+          "by_rep": [
+            -4.1667,
+            0.0,
+            0.0
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": -4.1667,
+          "by_rep": [
+            -25.0,
+            -4.1667,
+            0.0
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": -4.1667,
+          "by_rep": [
+            -20.8333,
+            0.0,
+            -4.1667
+          ]
+        },
+        "interaction": {
+          "median": 4.1667,
+          "by_rep": [
+            4.1667,
+            4.1667,
+            -4.1667
+          ]
+        }
+      },
+      "goodput_rps": {
+        "reserve_when_protection_off": {
+          "median": -0.019,
+          "by_rep": [
+            -0.072,
+            -0.012,
+            -0.019
+          ]
+        },
+        "reserve_when_protection_on": {
+          "median": -0.017,
+          "by_rep": [
+            -0.113,
+            0.011,
+            -0.017
+          ]
+        },
+        "protection_when_reserve_off": {
+          "median": -0.022,
+          "by_rep": [
+            -0.214,
+            -0.015,
+            -0.022
+          ]
+        },
+        "protection_when_reserve_on": {
+          "median": -0.02,
+          "by_rep": [
+            -0.255,
+            0.008,
+            -0.02
+          ]
+        },
+        "interaction": {
+          "median": 0.002,
+          "by_rep": [
+            -0.041,
+            0.023,
+            0.002
+          ]
+        }
+      }
+    }
+  }
+}

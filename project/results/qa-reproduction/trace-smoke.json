@@ -1,0 +1,42 @@
+[
+  {
+    "arrival_s": 0.1,
+    "id": "long-7a503a81877d3baca86f8d7179209e4899823433ab3326f3",
+    "cache_tag": "50cad44b0279bb1a"
+  },
+  {
+    "arrival_s": 0.115,
+    "id": "long-1f3b1e37c3d2ead7ab4fe7dd9d5cddd55b2c76d28e6bfc86",
+    "cache_tag": "50cad44b0279bb1a"
+  },
+  {
+    "arrival_s": 0.13,
+    "id": "long-46b15f1200c46251053ec3dfa806dbdf515eb34053a5e0d1",
+    "cache_tag": "50cad44b0279bb1a"
+  },
+  {
+    "arrival_s": 0.145,
+    "id": "long-ec016e90ac78727f3c4aa176db472724bda53c07cb8cb696",
+    "cache_tag": "50cad44b0279bb1a"
+  },
+  {
+    "arrival_s": 0.16,
+    "id": "long-45e06726b160cfb851e2179017f90e37f4f4dec62f346e33",
+    "cache_tag": "50cad44b0279bb1a"
+  },
+  {
+    "arrival_s": 0.22,
+    "id": "short-57264684708984140094c124",
+    "cache_tag": "50cad44b0279bb1a"
+  },
+  {
+    "arrival_s": 0.97,
+    "id": "short-5726fe95dd62a815002e9732",
+    "cache_tag": "50cad44b0279bb1a"
+  },
+  {
+    "arrival_s": 1.72,
+    "id": "short-56e1b355e3433e14004230b2",
+    "cache_tag": "50cad44b0279bb1a"
+  }
+]

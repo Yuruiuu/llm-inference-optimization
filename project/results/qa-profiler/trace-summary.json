@@ -1,0 +1,39 @@
+[
+  {
+    "file": "dell-PowerEdge-R740_334962.1796740827059490778.pt.trace.json.gz",
+    "kernel_events": 31356,
+    "kernel_window_ms": 6473.044,
+    "kernel_active_union_ms": 5947.462,
+    "kernel_gaps_over_1ms": 101,
+    "longest_kernel_gap_ms": 19.089,
+    "cuda_graph_launch_calls": 1740,
+    "cuda_kernel_launch_calls": 13820,
+    "top_kernels_by_total_ms": [
+      {
+        "kernel": "ampere_bf16_s16816gemm_bf16_128x256_ldg8_f2f_stages_64x3_tn",
+        "total_ms": 2148.528
+      },
+      {
+        "kernel": "ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_64x3_tn",
+        "total_ms": 1014.049
+      },
+      {
+        "kernel": "ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn",
+        "total_ms": 676.978
+      },
+      {
+        "kernel": "void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)",
+        "total_ms": 493.569
+      },
+      {
+        "kernel": "ampere_s16816gemm_bf16_128x64_ldg8_stages_32x6_tn",
+        "total_ms": 371.921
+      },
+      {
+        "kernel": "ampere_bf16_s16816gemm_bf16_128x256_ldg8_relu_f2f_stages_64x3_tn",
+        "total_ms": 269.871
+      }
+    ],
+    "scope": "Diagnostic trace includes client arrivals, engine idle time and profiler overhead. GPU gaps do not isolate CPU launch overhead."
+  }
+]

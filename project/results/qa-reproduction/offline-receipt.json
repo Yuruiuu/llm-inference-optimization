@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "upstream_data_sha256": [
+    "squad-dev.json",
+    "multifieldqa_en.jsonl"
+  ],
+  "matching_replay_summaries": 68,
+  "matching_reports": [
+    "qa-baseline/overview.json",
+    "qa-gateway/calibration-summary.json",
+    "qa-gateway/selection.json",
+    "qa-gateway/evaluation-summary.json",
+    "qa-profiler/trace-summary.json",
+    "qa-graph-20261211/summary.json",
+    "qa-graph-20261211/profile-summary.json",
+    "qa-graph-combination-20261211/summary.json",
+    "qa-output-check/summary.json",
+    "qa-output-check/paired-outputs.jsonl"
+  ]
+}
